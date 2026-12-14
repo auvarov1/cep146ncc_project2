@@ -1,1 +1,25 @@
-# cep146ncc_project2
+# CEP146 NCC Project2: Deepfakes and AI-generated misinformation
+
+## Team
+
+Andrei Uvarov - 137109252
+
+Milena Curbani Agnes - 120764261
+
+Tymur Harbar - 135313252
+
+Sanvi Arora - 135322253
+
+## Topic summary
+
+
+
+## Youtube link
+
+
+
+## AI evaluation files
+
+
+
+## References
