@@ -205,4 +205,16 @@ My overall impression is that you have a good foundation and have made a genuine
 
 # Reflection 
 
+## AI Grading Reflection
 
+We used two different AI models to evaluate our project based on the grading rubric. The first model gave us a total of 2/4, while the second gave us 2.5/4.
+
+One thing we noticed was that both evaluations were limited by the information the models could access. The first model was unable to open our YouTube video and could not properly verify some parts of the repository. As a result, its evaluation of the presentation was provisional and based mostly on the available documentation. The second model was able to watch the video, but still had difficulties accessing some repository files and verifying certain aspects of our GitHub collaboration.
+
+This affected their grades because some requirements were treated as unverified, even though that does not necessarily mean they were not completed. For example, the first model could not confirm the participation of all group members, while the second could verify it through the video. Both also had difficulty confirming individual contributions and some of the GitHub features we used.
+
+Despite these limitations, both models identified similar areas for improvement, particularly our documentation and how clearly our contributions were presented in the repository. I think the second evaluation was more useful for assessing the presentation because it could access the video and provide specific feedback. However, I don't think either grade should be considered completely accurate, since the models could not access or verify all the information needed to evaluate the project fairly.
+
+## AI Research Reflection
+
+AI was generally used to find and summarize sources. It was also used to refine the scripts. It helped to save time and have a more efficient reseach. 
